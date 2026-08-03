@@ -23,7 +23,7 @@ export default async function UpdatePasswordPage({ searchParams }: UpdatePasswor
       {from === 'account' && (
         <div className="mb-4">
           <Link href="/account">
-            <Button variant="secondary" size="sm">
+            <Button variant="secondary" size="sm" className="pl-6">
               <FaChevronLeft size={12} className="inline-block -ml-1 mr-1" />
               Back to account
             </Button>

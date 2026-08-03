@@ -55,8 +55,8 @@ export default async function ChangelogPage({ params }: ChangelogPageProps) {
         </div>
       ) : (
         <div className="space-y-6">
-          {patchesWithChangelogs.map((patch) => (
-            <div key={patch.id} className="card p-6">
+          {patchesWithChangelogs.map((patch, i) => (
+            <div key={patch.id} className={`card p-6${i === 0 ? " pl-8" : ""}`}>
               <div className="mb-4 flex items-center justify-between">
                 <div>
                   <h2 className="text-xl font-semibold">
