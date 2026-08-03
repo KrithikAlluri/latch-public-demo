@@ -27,11 +27,11 @@ export default async function AccountPage({ searchParams }: AccountPageProps) {
   const needsInitialSetup = !profile || profile.username == null
 
   return (
-    <div className="mx-auto my-auto max-w-screen-lg px-6 py-10">
-      <div className="flex flex-row justify-between items-end">
+    <div className="mx-auto my-auto max-w-screen-lg px-6 py-10 pl-8">
+      <div className="flex flex-row justify-between items-end w-full">
         <div className="flex flex-col">
           <div className="flex items-center justify-between">
-            <h1 className="text-3xl font-bold tracking-tight">{needsInitialSetup ? 'Finish setting up your account' : 'Your account'}</h1>
+            <h1 className="text-3xl font-semibold tracking-tight">{needsInitialSetup ? 'Finish setting up your account' : 'Your account'}</h1>
           </div>
           <p className="mt-2 text-[15px] text-foreground/80 max-w-md">
             {needsInitialSetup ? 'Choose a unique username to get started. You can update other details later.' : 'Manage profile details and avatar.'}
